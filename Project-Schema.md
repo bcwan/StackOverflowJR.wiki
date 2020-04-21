@@ -59,6 +59,17 @@
 * index on **`question_id`**
 * index on **`answerer_id`**
 
+## **`tags`**
+***
+
+| Column Name   | Data Type     | Details                    |
+| ------------- |-------------  | -----------------------    |
+| user_id       | integer       | not null, primary key      |
+| tag_id        | integer       | not null, indexed          |
+| tag_name      | string        | not null                   |
+
+* index on **`tag_id`**
+
 
 
 
