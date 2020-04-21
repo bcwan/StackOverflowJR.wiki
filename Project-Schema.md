@@ -4,7 +4,7 @@
 ***
 
 | Column Name   | Data Type     | Details                    |
-| ------------- |-------------| -----------------------   |
+| ------------- |-------------  | -----------------------    |
 | id            | integer       | not null, primary key      |
 | username      | string        | not null, indexed, unique  |
 | email         | string        | not null, indexed, unique  |
@@ -15,10 +15,31 @@
 | silver_points | integer       | not null                   |
 | gold_points   | integer       | not null                   |
 | location      | string        | not null                   |
+| created_date  | datetime      | not null                   |
+| updated_date  | string        |                            |
 
 * index on **`username, unique: true`**
 * index on **`email, unique: true`**
 * index on **`session_token, unique: true`**
 
+***
+
+## **`questions`**
+***
+
+| Column Name   | Data Type     | Details                    |
+| ------------- |-------------  | -----------------------    |
+| id            | integer       | not null, primary key      |
+| title         | string        | not null                   |
+| tags_id       | integer       | not null, indexed          |
+| questioner_id | integer       | not null, indexed          |
+| publish_date  | datetime      | not null                   |
+| reputation    | integer       | not null                   |
+| description   | string        | not null                   |
+| solved        | boolean       | not null                   |
+| has_answers   | boolean       | not null                   |
+
+* index on **`tags_id`**
+* index on **`questioner_id`**
 
 
