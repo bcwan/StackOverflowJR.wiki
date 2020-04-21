@@ -58,7 +58,7 @@
 | description   | string        | not null                   |
 | answerer_id   | integer       | not null, indexed          |
 | created_date  | datetime      | not null                   |
-| updated_date  | string        |                            |
+| updated_date  | datetime      |                            |
 
 * index on **`question_id`**
 * index on **`answerer_id`**
@@ -85,7 +85,7 @@
 | timestamp     | datetime      | not null                   |
 | reputation    | integer       | not null                   |
 | created_date  | datetime      | not null                   |
-| updated_date  | string        |                            |
+| updated_date  | datetime      |                            |
 
 * index on **`question_id, unique: true`**
 
