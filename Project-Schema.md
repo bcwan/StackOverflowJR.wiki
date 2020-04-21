@@ -38,6 +38,8 @@
 | description   | string        | not null                   |
 | solved        | boolean       | not null                   |
 | has_answers   | boolean       | not null                   |
+| created_date  | datetime      | not null                   |
+| updated_date  | string        |                            |
 
 * index on **`tags_id`**
 * index on **`questioner_id`**
@@ -55,6 +57,8 @@
 | reputation    | integer       | not null                   |
 | description   | string        | not null                   |
 | answerer_id   | integer       | not null, indexed          |
+| created_date  | datetime      | not null                   |
+| updated_date  | string        |                            |
 
 * index on **`question_id`**
 * index on **`answerer_id`**
@@ -70,6 +74,40 @@
 
 * index on **`tag_id`**
 
+## **`subquestions`**
+***
+
+| Column Name   | Data Type     | Details                    |
+| ------------- |-------------  | -----------------------    |
+| id            | integer       | not null, primary key      |
+| question_id   | integer       | not null, indexed, unique  |
+| user_id       | integer       | not null, primary key      |
+| timestamp     | datetime      | not null                   |
+| reputation    | integer       | not null                   |
+| created_date  | datetime      | not null                   |
+| updated_date  | string        |                            |
+
+* index on **`question_id, unique: true`**
+
+***
+
+## **`subanswers`**
+***
+
+| Column Name   | Data Type     | Details                    |
+| ------------- |-------------  | -----------------------    |
+| id            | integer       | not null, primary key      |
+| question_id   | integer       | not null, indexed, unique  |
+| answer_id     | integer       | not null, indexed, unique  |
+| user_id       | integer       | not null, primary key      |
+| timestamp     | datetime      | not null                   |
+| reputation    | integer       | not null                   |
+| created_date  | datetime      | not null                   |
+| updated_date  | datetime      |                            |
+
+* index on **`question_id, unique: true`**
+
+***
 
 
 
