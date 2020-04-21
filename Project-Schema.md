@@ -106,7 +106,7 @@
 | updated_date  | datetime      |                            |
 
 * index on **`question_id, unique: true`**
-
+* index on **`answer_id, unique: true`**
 ***
 
 
