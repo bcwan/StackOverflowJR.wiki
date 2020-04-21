@@ -42,4 +42,23 @@
 * index on **`tags_id`**
 * index on **`questioner_id`**
 
+***
+
+## **`answers`**
+***
+
+| Column Name   | Data Type     | Details                    |
+| ------------- |-------------  | -----------------------    |
+| id            | integer       | not null, primary key      |
+| question_id   | integer       | not null, indexed          |
+| timestamp     | datetime      | not null                   |
+| reputation    | integer       | not null                   |
+| description   | string        | not null                   |
+| answerer_id   | integer       | not null, indexed          |
+
+* index on **`question_id`**
+* index on **`answerer_id`**
+
+
+
 
