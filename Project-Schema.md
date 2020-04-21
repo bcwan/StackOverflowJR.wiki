@@ -16,7 +16,7 @@
 | gold_points   | integer       | not null                   |
 | location      | string        | not null                   |
 
-* index on **username, unique: true**
+* index on **`username, unique: true`**
 
 
 
