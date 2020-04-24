@@ -9,6 +9,6 @@ StackOverflowJR is a historical view of StackOverFlow before it became what it i
 * MVP List
 * Database Schema
 * Sample State
-* Backend Routes
-* Frontend Routes
+* Back End Routes
+* Front End Routes
 
