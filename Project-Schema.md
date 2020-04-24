@@ -43,6 +43,8 @@
 
 * index on **`tags_id`**
 * index on **`questioner_id`**
+* `questioner_id` references `users`
+* 
 
 ***
 
@@ -68,7 +70,6 @@
 
 | Column Name   | Data Type     | Details                    |
 | ------------- |-------------  | -----------------------    |
-| user_id       | integer       | not null, primary key      |
 | tag_id        | integer       | not null, indexed          |
 | tag_name      | string        | not null                   |
 
