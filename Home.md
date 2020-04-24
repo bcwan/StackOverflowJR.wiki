@@ -7,7 +7,7 @@ StackOverflowJR is a historical view of StackOverFlow before it became what it i
 ## Contents (Accessible with links on the right)
 ---
 * MVP List
-* Database Schema
+* Project Schema
 * Sample State
 * Back End Routes
 * Front End Routes
