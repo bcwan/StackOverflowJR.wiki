@@ -2,7 +2,7 @@
 ---
 StackOverflowJR is a historical view of StackOverFlow before it became what it is today. Like Chromium browser for Google Chrome, now one can see how StackOverflow was implemented during its heyday.
 
-* Link to live page: 
+* Link to live page: (link will be posted as soon as deployed)
 
 ## Contents (Accessible with links on the right as well)
 ---
