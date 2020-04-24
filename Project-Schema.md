@@ -44,7 +44,7 @@
 * index on **`tags_id`**
 * index on **`questioner_id`**
 * **`questioner_id`** references **`users`**
-* `tags_id` references **`tags`**
+* **`tags_id`** references **`tags`**
 
 ***
 
@@ -64,13 +64,15 @@
 
 * index on **`question_id`**
 * index on **`answerer_id`**
+* **`question_id`** references **`questions`**
+* **`answerer_id`** references **`users`**
 
 ## **`tags`**
 ***
 
 | Column Name   | Data Type     | Details                    |
 | ------------- |-------------  | -----------------------    |
-| tag_id        | integer       | not null, indexed          |
+| id            | integer       | not null, indexed          |
 | tag_name      | string        | not null                   |
 
 * index on **`tag_id`**
@@ -89,6 +91,8 @@
 | updated_date  | datetime      |                            |
 
 * index on **`question_id, unique: true`**
+* **`question_id`** references **`questions`**
+* **`user_id`** references **`users`**
 
 ***
 
@@ -98,7 +102,6 @@
 | Column Name   | Data Type     | Details                    |
 | ------------- |-------------  | -----------------------    |
 | id            | integer       | not null, primary key      |
-| question_id   | integer       | not null, indexed, unique  |
 | answer_id     | integer       | not null, indexed, unique  |
 | user_id       | integer       | not null, primary key      |
 | timestamp     | datetime      | not null                   |
@@ -108,6 +111,9 @@
 
 * index on **`question_id, unique: true`**
 * index on **`answer_id, unique: true`**
+* **`answer_id`** references **`answers`**
+* **`user_id`** references **`users`**
+
 ***
 
 
