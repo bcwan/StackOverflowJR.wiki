@@ -43,8 +43,8 @@
 
 * index on **`tags_id`**
 * index on **`questioner_id`**
-* `questioner_id` references `users`
-* 
+* **`questioner_id`** references **`users`**
+* `tags_id` references **`tags`**
 
 ***
 
