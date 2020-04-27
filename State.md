@@ -38,7 +38,7 @@
       199: {
         title: "Why is React so cool?",
         id: 199,
-        questioner_id: ,
+        questioner_id: 2,
         tags_id: [1, 3],
         reputation: 8,
         description: "Answer me dudes?",
