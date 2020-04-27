@@ -16,7 +16,7 @@
 | gold_points   | integer       | not null                   |
 | location      | string        | not null                   |
 | created_date  | datetime      | not null                   |
-| updated_date  | string        |                            |
+| updated_date  | datetime      |                            |
 
 * index on **`username, unique: true`**
 * index on **`email, unique: true`**
@@ -39,7 +39,7 @@
 | solved        | boolean       | not null                   |
 | has_answers   | boolean       | not null                   |
 | created_date  | datetime      | not null                   |
-| updated_date  | string        |                            |
+| updated_date  | datetime      |                            |
 
 * index on **`tags_id`**
 * index on **`questioner_id`**
