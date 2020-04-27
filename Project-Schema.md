@@ -16,7 +16,7 @@
 | gold_points   | integer       | not null                   |
 | location      | string        | not null                   |
 | created_date  | datetime      | not null                   |
-| updated_date  | datetime      |                            |
+| updated_date  | datetime      | not null                   |
 
 * index on **`username, unique: true`**
 * index on **`email, unique: true`**
@@ -39,7 +39,7 @@
 | solved        | boolean       | not null                   |
 | has_answers   | boolean       | not null                   |
 | created_date  | datetime      | not null                   |
-| updated_date  | datetime      |                            |
+| updated_date  | datetime      | not null                   |
 
 * index on **`tags_id`**
 * index on **`questioner_id`**
@@ -60,7 +60,7 @@
 | description   | string        | not null                   |
 | answerer_id   | integer       | not null, indexed          |
 | created_date  | datetime      | not null                   |
-| updated_date  | datetime      |                            |
+| updated_date  | datetime      | not null                   |
 
 * index on **`question_id`**
 * index on **`answerer_id`**
@@ -88,7 +88,7 @@
 | timestamp     | datetime      | not null                   |
 | reputation    | integer       | not null                   |
 | created_date  | datetime      | not null                   |
-| updated_date  | datetime      |                            |
+| updated_date  | datetime      | not null                   |
 
 * index on **`question_id, unique: true`**
 * **`question_id`** references **`questions`**
@@ -107,7 +107,7 @@
 | timestamp     | datetime      | not null                   |
 | reputation    | integer       | not null                   |
 | created_date  | datetime      | not null                   |
-| updated_date  | datetime      |                            |
+| updated_date  | datetime      | not null                   |
 
 * index on **`question_id, unique: true`**
 * index on **`answer_id, unique: true`**
