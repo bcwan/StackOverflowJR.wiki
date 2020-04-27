@@ -1,5 +1,7 @@
 # MVP List
 ---
+StackOverflowJR is a historical view of StackOverFlow before it became what it is today. Like Chromium browser for Google Chrome, now one can see how StackOverflow was implemented during its heyday.
+
 ### 1. Hosting on Heroku (every day)
     * Understanding how to host Heroku
     * Deploying on Heroku as often as possible to reduce errors
