@@ -46,4 +46,7 @@
  * `DELETE /api/comments/:id` - delete a comment (from a question or answer)
  * `PATCH /api/comments/:id` -  updates a comment
 
+## `upvotes`
 
+
+## `downvotes`
