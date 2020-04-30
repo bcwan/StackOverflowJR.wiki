@@ -100,7 +100,7 @@
 | id            | integer       | not null, primary key      |
 | question_id   | integer       | not null, indexed, unique  |
 | user_id       | integer       | not null, primary key      |
-| type          | string        | not null                   |
+| context_type  | string        | not null                   |
 | answer_id     | integer       | not null                   |
 | contents      | string        | not null                   |
 | created_date  | datetime      | not null                   |
