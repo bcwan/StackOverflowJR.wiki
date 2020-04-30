@@ -73,6 +73,24 @@
         question_id: 1,
         tag_id: [10, 15]
       }
+    },
+    upvote: {
+       1: {
+         id: 1,
+         comment_id: null,
+         question_id: null,
+         answer_id: 100,
+         user_id: [1, 3, 50]
+       }
+    }, 
+    downvote: { 
+       1: {
+         id: 1,
+         comment_id: null,
+         question_id: null,
+         answer_id: 100,
+         user_id: [2, 4, 51]
+       }
     }
   },
   ui: {
