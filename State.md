@@ -48,16 +48,13 @@
         description: "How does this question work?",
         answer_id: null,
         user_id: 1,
-      }
-    },
-    comments: {
+      },
       12: {
         id: 12,
         question_id: null,
         user_id: 1,
         answer_id: 21,
         description: "Just keep at it my friend.",
-      }
     },
     tags: {
       10: {
