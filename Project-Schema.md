@@ -111,7 +111,7 @@
 * **`user_id`** references **`users`**
 * can only either be referring to a question or an answer
 
-## **`upvote`**
+## **`upvotes`**
 ***
 
 | Column Name   | Data Type     | Details                    |
@@ -128,7 +128,7 @@
 * **`user_id`** references **`users`**
 * can refer only to either a comment, answer, or question, not two or more
 
-## **`downvote`**
+## **`downvotes`**
 ***
 
 | Column Name   | Data Type     | Details                    |
