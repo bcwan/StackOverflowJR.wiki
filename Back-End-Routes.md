@@ -40,6 +40,10 @@
  * `PATCH /api/associations/:tagId` - updates association (maybe add or remove a question from a tag)
 
 ## `comments`
- 
+ * `SHOW /api/comments/:answerId` - returns a list of comments from an answer
+ * `SHOW /api/comments/:questionId` - returns a list of comments from a question
+ * `POST /api/comments/:id/ - post a comment (from a question or answer)
+ * `DELETE /api/comments/:id - delete a comment (from a question or answer)
+ * `PATCH /api/comments/:id -  updates a comment
 
 
