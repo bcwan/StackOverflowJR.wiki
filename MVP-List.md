@@ -20,12 +20,12 @@ StackOverflowJR is a historical view of StackOverFlow before it became what it i
 ### 5. Search for Questions (2 days: 05-04-20 to 05-05-20)
  * Users can search for questions based on a tag
  * Users can search for a question based on key words or tags
-### 4. Upvote/Downvote (2 days: 05-06-20 to 05-07-20)
+### 6. Upvote/Downvote (2 days: 05-06-20 to 05-07-20)
  * Users can upvote and downvote the answer, question, or comments
  * An upvote and downvote answer or question affects the user's reputation
-### 6. Questions Tags (2 days: 05-07-20 to 05-08-20)
+### 7. Questions Tags (2 days: 05-07-20 to 05-08-20)
  * Users can view a webpage of questions based on a tag (category)
  * Users can change a question's tag/category
-### 7. Production README.md (0.5 day: 05-08-20)
+### 8. Production README.md (0.5 day: 05-08-20)
  * Lists details of the application and the technologies used
  * Shows people how to deploy the app on their own local computer from Github Repo
