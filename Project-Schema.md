@@ -98,10 +98,9 @@
 | Column Name   | Data Type     | Details                    |
 | ------------- |-------------  | -----------------------    |
 | id            | integer       | not null, primary key      |
-| question_id   | integer       | not null, indexed, unique  |
+| question_id   | integer       | can be null                |
 | user_id       | integer       | not null, primary key      |
-| context_type  | string        | not null                   |
-| answer_id     | integer       | not null                   |
+| answer_id     | integer       | can be null                |
 | contents      | string        | not null                   |
 | created_date  | datetime      | not null                   |
 | updated_date  | datetime      | not null                   |
@@ -109,6 +108,23 @@
 * index on **`question_id, unique: true`**
 * **`question_id`** references **`questions`**
 * **`answer_id`** references **`answers`**
+* **`user_id`** references **`users`**
+
+## **`upvote`**
+***
+
+| Column Name   | Data Type     | Details                    |
+| ------------- |-------------  | -----------------------    |
+| id            | integer       | not null, primary key      |
+| comment_id    | integer       | can be null                |
+| question_id   | integer       | can be null                |
+| answer_id     | integer       | can be null                |
+| user_id       | integer       | not null, primary key      |
+
+* index on **`context_type, unique: true`**
+* **`question_id`** references **`questions`**
+* **`answer_id`** references **`answers`**
+* **`comment_id`** references **`comments`**
 * **`user_id`** references **`users`**
 
 ***
