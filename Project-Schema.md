@@ -92,7 +92,7 @@
 * **`question_id`** references **`questions`**
 * **`tag_id`** references **`tags`**
 
-## **`subquestions`**
+## **`comments`**
 ***
 
 | Column Name   | Data Type     | Details                    |
@@ -100,36 +100,19 @@
 | id            | integer       | not null, primary key      |
 | question_id   | integer       | not null, indexed, unique  |
 | user_id       | integer       | not null, primary key      |
-| timestamp     | datetime      | not null                   |
-| reputation    | integer       | not null                   |
+| type          | string        | not null                   |
+| answer_id     | integer       | not null                   |
+| contents      | string        | not null                   |
 | created_date  | datetime      | not null                   |
 | updated_date  | datetime      | not null                   |
 
 * index on **`question_id, unique: true`**
 * **`question_id`** references **`questions`**
-* **`user_id`** references **`users`**
-
-***
-
-## **`subanswers`**
-***
-
-| Column Name   | Data Type     | Details                    |
-| ------------- |-------------  | -----------------------    |
-| id            | integer       | not null, primary key      |
-| answer_id     | integer       | not null, indexed, unique  |
-| user_id       | integer       | not null, primary key      |
-| timestamp     | datetime      | not null                   |
-| reputation    | integer       | not null                   |
-| created_date  | datetime      | not null                   |
-| updated_date  | datetime      | not null                   |
-
-* index on **`question_id, unique: true`**
-* index on **`answer_id, unique: true`**
 * **`answer_id`** references **`answers`**
 * **`user_id`** references **`users`**
 
 ***
+
 
 
 
