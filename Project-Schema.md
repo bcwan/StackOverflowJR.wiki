@@ -109,6 +109,7 @@
 * **`question_id`** references **`questions`**
 * **`answer_id`** references **`answers`**
 * **`user_id`** references **`users`**
+* can only either be referring to a question or an answer
 
 ## **`upvote`**
 ***
@@ -125,7 +126,7 @@
 * **`answer_id`** references **`answers`**
 * **`comment_id`** references **`comments`**
 * **`user_id`** references **`users`**
-* can refer only to a comment, answer, or question, not two or more
+* can refer only to either a comment, answer, or question, not two or more
 
 ## **`downvote`**
 ***
@@ -142,7 +143,7 @@
 * **`answer_id`** references **`answers`**
 * **`comment_id`** references **`comments`**
 * **`user_id`** references **`users`**
-* can refer only to a comment, answer, or question, not two or more
+* can refer only to either a comment, answer, or question, not two or more
 
 ***
 
