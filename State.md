@@ -19,18 +19,18 @@
         id: 21,
         questioner_id: 1,
         tags_id: [1, 3],
-        reputation: 19,
         description: "I'm having trouble starting my first React component. Any pointers. Thanks.",
         solved: false,
+        has_answers: true,
       },
       199: {
         title: "Why is React so cool?",
         id: 199,
         questioner_id: 2,
         tags_id: [1, 3],
-        reputation: 8,
         description: "Answer me dudes?",
         solved: false,
+        has_answers: false,
       }
     },
     answers: {
@@ -39,24 +39,23 @@
         question_id: 21,
         answerer_id: 82,
         description: "Study react docs bro",
-        reputation: 900,
       }
     },
-    subquestions: {
+    comments: {
       10: {
         id: 10,
         question_id: 21,
         description: "How does this question work?",
-        reputation: 100,
+        answer_id: null,
         user_id: 1,
       }
     },
-    subanswers: {
+    comments: {
       12: {
         id: 12,
-        answer_id: 14,
-        question_id: 123,
+        question_id: null,
         user_id: 1,
+        answer_id: 21,
         description: "Just keep at it my friend.",
       }
     },
@@ -69,8 +68,14 @@
         id: 15,
           tag_name: "React",
       }
+    },
+    associations: {
+      34: {
+        id: 34,
+        question_id: 1,
+        tag_id: [10, 15]
+      }
     }
-
   },
   ui: {
       loading: true/false
