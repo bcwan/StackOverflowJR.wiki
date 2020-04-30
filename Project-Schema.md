@@ -79,6 +79,19 @@
 
 * index on **`tag_id`**
 
+## **`associations`**
+***
+
+| Column Name   | Data Type     | Details                    |
+| ------------- |-------------  | -----------------------    |
+| id            | integer       | not null, indexed          |
+| tag_id        | integer       | not null                   |
+| question_id   | integer       | not null                   |
+
+* index on **`tag_id`**
+* **`question_id`** references **`questions`**
+* **`tag_id`** references **`tags`**
+
 ## **`subquestions`**
 ***
 
