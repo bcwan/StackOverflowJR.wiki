@@ -59,8 +59,6 @@
 | ------------- |-------------  | -----------------------    |
 | id            | integer       | not null, primary key      |
 | question_id   | integer       | not null, indexed          |
-| timestamp     | datetime      | not null                   |
-| reputation    | integer       | not null                   |
 | description   | string        | not null                   |
 | answerer_id   | integer       | not null, indexed          |
 | created_date  | datetime      | not null                   |
