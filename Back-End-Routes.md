@@ -5,9 +5,10 @@
 
 ## API Endpoints
 ## `users`
- * `GET /api/users` - returns information about their reputation and descriptions 
+ * 'GET  /api/users - shows a whole list of users
+ * `SHOW /api/users/:id` - returns information about their reputation and descriptions 
  * `POST /api/users` - sign up
- * `PATCH /api/users` - updates an user's credentials
+ * `PATCH /api/users/:id` - updates an user's credentials
 
 ## `session`
  * `POST /api/session` - login
@@ -19,6 +20,12 @@
  * `POST /api/questions` - creates a question
  * `PATCH /api/questions/:id` - updates a question based on id
  * `DELETE /api/questions/:id` - deletes a questions
+
+## `answers`
+ * `SHOW /api/answers/:questionId` - returns answers for particular question
+ * `POST /api/answers/:questionId` - post a new answer for a question
+ * `PATCH /api/answers/:questionId/:id` - updates an based on particular answer
+ * `DELETE /api/answers/:id` - deletes an answer
 
 ## `reputations`
  * `POST /api/questions/:id/reputations` - increase a question's reputation
