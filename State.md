@@ -6,23 +6,11 @@
         id: 1,
         username: "bcwan",
         email: "bcwan@gmail.com",
-        reputation: 122,
-        name: "Brian Wan",
-        location: "San Francisco, California",
-        bronze_points: 10,
-        silver_points: 5,
-        gold_points: 40,
       },
       82: {
         id: 82,
         username: "sammy_the_redux_slug",
         email: "sammy@ucsc.edu",
-        reputation: 12100,
-        name: "Sammy Reacts-on-Redux",
-        location: "Santa Cruz, California",
-        bronze_points: 1011,
-        silver_points: 500,
-        gold_points: 8000,
       }
     },
     questions: {
