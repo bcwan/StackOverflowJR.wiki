@@ -27,6 +27,19 @@
  * `PATCH /api/answers/:questionId/:id` - updates an based on particular answer
  * `DELETE /api/answers/:id` - deletes an answer
 
-## `reputations`
- * `POST /api/questions/:id/reputations` - increase a question's reputation
- * `DELETE /api/questions/:id/reputations` - decrease a question's repuation
+## `tags`
+ * `GET /api/tags` - returns index of tags
+ * `POST /api/tags/` - creates a new tag
+ * `PATCH /api/tags/:id` - updates a tag
+ * `SHOW /api/tags/:id` - returns a particular tag
+ * `DELETE /api/tags/:id` - deletes a tag
+
+## `associations`
+ * `SHOW /api/associations/:tagId` - returns a list of questions based on tags
+ * `POST /api/associations/:tagId` - adds a question to the association (or tag)
+ * `PATCH /api/associations/:tagId` - updates association (maybe add or remove a question from a tag)
+
+## `comments`
+ 
+
+
