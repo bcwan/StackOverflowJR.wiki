@@ -21,11 +21,11 @@
 ## **`reputations`**
 | Column Name   | Data Type     | Details                    |
 | ------------- |-------------  | -----------------------    |
+| user_id       | integer       | not null                   |
 | reputation    | integer       | not null                   |
 | bronze_points | integer       | not null                   |
 | silver_points | integer       | not null                   |
 | gold_points   | integer       | not null                   |
-| location      | string        | not null                   |
 
 ***
 
