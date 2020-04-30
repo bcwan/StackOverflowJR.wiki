@@ -125,6 +125,7 @@
 * **`answer_id`** references **`answers`**
 * **`comment_id`** references **`comments`**
 * **`user_id`** references **`users`**
+* can refer only to a comment, answer, or question, not two or more
 
 ## **`downvote`**
 ***
@@ -141,6 +142,8 @@
 * **`answer_id`** references **`answers`**
 * **`comment_id`** references **`comments`**
 * **`user_id`** references **`users`**
+* can refer only to a comment, answer, or question, not two or more
+
 ***
 
 
