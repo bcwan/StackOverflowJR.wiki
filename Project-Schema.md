@@ -19,6 +19,7 @@
 
 ***
 ## **`reputations`**
+***
 | Column Name   | Data Type     | Details                    |
 | ------------- |-------------  | -----------------------    |
 | user_id       | integer       | not null                   |
