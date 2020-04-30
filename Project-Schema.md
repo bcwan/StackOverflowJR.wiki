@@ -22,11 +22,13 @@
 ***
 | Column Name   | Data Type     | Details                    |
 | ------------- |-------------  | -----------------------    |
+| id            | integer       | not null, primary key      |
 | user_id       | integer       | not null                   |
 | reputation    | integer       | not null                   |
 | bronze_points | integer       | not null                   |
 | silver_points | integer       | not null                   |
 | gold_points   | integer       | not null                   |
+* **`user_id`** references **`users`**
 
 ***
 
