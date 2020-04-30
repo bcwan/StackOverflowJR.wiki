@@ -39,10 +39,7 @@
 | ------------- |-------------  | -----------------------    |
 | id            | integer       | not null, primary key      |
 | title         | string        | not null                   |
-| tags_id       | integer       | not null, indexed          |
 | questioner_id | integer       | not null, indexed          |
-| publish_date  | datetime      | not null                   |
-| reputation    | integer       | not null                   |
 | description   | string        | not null                   |
 | solved        | boolean       | not null                   |
 | has_answers   | boolean       | not null                   |
@@ -52,7 +49,6 @@
 * index on **`tags_id`**
 * index on **`questioner_id`**
 * **`questioner_id`** references **`users`**
-* **`tags_id`** references **`tags`**
 
 ***
 
