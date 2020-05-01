@@ -46,7 +46,6 @@
 | created_date  | datetime      | not null                   |
 | updated_date  | datetime      | not null                   |
 
-* index on **`tags_id`**
 * index on **`questioner_id`**
 * **`questioner_id`** references **`users`**
 
