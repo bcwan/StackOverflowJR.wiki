@@ -51,6 +51,11 @@
  * `SHOW /api/upvotes/:answerId` - returns a list of users that upvoted a particular answer
  * `SHOW /api/upvotes/:commentId` - returns a list of users that upvoted a particular comment
  * `POST /api/upvotes` - adds an upvote
- * `DELETE /api/upvotes/:id` - deletes an upvote
+ * `DELETE /api/upvotes/:id` - deletes an upvote (decreases a upvote number)
 
 ## `downvotes`
+ * `SHOW /api/downvotes/:questionId` - returns a list of users that downvoted a particular question
+ * `SHOW /api/downvotes/:answerId` - returns a list of users that downvoted a particular answer
+ * `SHOW /api/downvotes/:commentId` - returns a list of users that downvoted a particular comment
+ * `POST /api/downvotes` - adds an downvote
+ * `DELETE /api/downvotes/:id` - deletes an downvote (decreases a downvote, increasing voting number)
