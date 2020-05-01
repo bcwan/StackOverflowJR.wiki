@@ -47,6 +47,10 @@
  * `PATCH /api/comments/:id` -  updates a comment
 
 ## `upvotes`
-
+ * `SHOW /api/upvotes/:questionId` - returns a list of users that upvoted a particular question
+ * `SHOW /api/upvotes/:answerId` - returns a list of users that upvoted a particular answer
+ * `SHOW /api/upvotes/:commentId` - returns a list of users that upvoted a particular comment
+ * `POST /api/upvotes` - adds an upvote
+ * `DELETE /api/upvotes/:id` - deletes an upvote
 
 ## `downvotes`
