@@ -17,9 +17,10 @@
 ## `questions`
  * `GET /api/questions` - returns index of questions
  * `SHOW /api/questions/:id` - returns a particular question
- * `POST /api/questions` - creates a question
- * `PATCH /api/questions/:id` - updates a question based on id
- * `DELETE /api/questions/:id` - deletes a questions
+ * `GET /api/user/questions` - returns index of questions from user
+ * `POST /api/user/questions` - creates a question
+ * `PATCH /api/user/questions/:id` - updates a question based on id
+ * `DELETE /api/user/questions/:id` - deletes a questions
 
 ## `answers`
  * `SHOW /api/answers/:questionId` - returns answers for particular question
