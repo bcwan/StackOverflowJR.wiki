@@ -2,7 +2,7 @@
 ---
 ## Contents (Accessible with links on the right as well)
 ---
-* Link to live page: (link will be posted as soon as deployed)
+* Link to live page: https://stackoverflow-jr.herokuapp.com/#/
 * [MVP List](https://github.com/bcwan/StackOverflowJR/wiki/MVP-List)
 * [Project Schema](https://github.com/bcwan/StackOverflowJR/wiki/Project-Schema)
 * [Sample State](https://github.com/bcwan/StackOverflowJR/wiki/State)
